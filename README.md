@@ -2,6 +2,11 @@
 
 # Luma Lyrics
 
+> [!IMPORTANT]
+> **Free Palestine 🇵🇸**
+>
+> **This project is no longer maintained** because of Spotify’s involvement with Israel. No further updates, bug fixes or support are planned.
+
 **Synced, word-by-word lyrics for Spotify desktop. A fullscreen Spicetify extension.**
 
 [![Latest release](https://img.shields.io/github/v/release/Altertone/Luma-Lyrics?style=flat-square&color=6750A4)](https://github.com/Altertone/Luma-Lyrics/releases/latest)
