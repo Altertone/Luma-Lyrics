@@ -2,7 +2,6 @@
 
 # Luma Lyrics
 
-> [!IMPORTANT]
 > **Free Palestine 🇵🇸**
 >
 > **This project is no longer maintained** because of Spotify’s involvement with Israel. No further updates, bug fixes or support are planned.
